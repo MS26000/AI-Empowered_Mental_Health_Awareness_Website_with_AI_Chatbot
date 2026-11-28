@@ -1,6 +1,4 @@
 # Secrets (API keys, passwords)
-.env
-.env.*
 !.env.example
 *.key
 secrets.json
@@ -36,8 +34,8 @@ datasets/
 # Jupyter, logs, editors, OS
 .ipynb_checkpoints/
 *.log
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
 desktop.ini
+config.bat
