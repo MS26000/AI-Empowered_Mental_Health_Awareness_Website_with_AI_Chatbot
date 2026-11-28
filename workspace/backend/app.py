@@ -87,6 +87,8 @@ def root():
 @app.route("/tables", methods=["GET"])
 def show_tables():
     from sqlalchemy import inspect
+import utils.transport
+import utils.session
     inspector = inspect(engine)
     return jsonify({"tables": inspector.get_table_names()})
 
